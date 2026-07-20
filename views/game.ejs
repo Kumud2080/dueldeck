@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deck Duel</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="table">
+    <h1>🃏 Deck Duel</h1>
+
+    <div class="round">
+      <div class="hand">
+        <p class="hand-label">You</p>
+        <img src="<%= myCard.image %>" alt="<%= myCard.value %> of <%= myCard.suit %>" />
+      </div>
+
+      <div class="vs">VS</div>
+
+      <div class="hand">
+        <p class="hand-label">Dealer</p>
+        <img src="<%= dealerCard.image %>" alt="<%= dealerCard.value %> of <%= dealerCard.suit %>" />
+      </div>
+    </div>
+
+    <p class="result">
+      <%= result %>
+    </p>
+
+    <p class="remaining">Cards left in deck: <%= remaining %></p>
+
+    <div class="actions">
+      <% if (remaining >= 2) { %>
+        <a href="/draw?deck_id=<%= deckId %>" class="btn">Draw Again</a>
+      <% } %>
+      <a href="/new-game" class="btn btn-secondary">New Deck</a>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "deck-duel",
+  "version": "1.0.0",
+  "description": "A simple High Card game built with Express, Axios and EJS using the Deck of Cards API. Capstone project.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "Kumud Maheshwari",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "express": "^4.19.2",
+    "ejs": "^3.1.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
